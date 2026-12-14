@@ -1,0 +1,843 @@
+[
+  {
+    "path": "examples/synthetic/art/A_street.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1101,
+    "prompt": "cinematic anime background illustration, empty retro Japanese shopping arcade at dusk, glowing shop signs, wet pavement reflections, warm amber and teal palette, detailed painterly background, rich textures, 1990s fantasy anime aesthetic, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 36.4,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/A_record.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1102,
+    "prompt": "cinematic anime close-up, vintage turntable with a spinning vinyl record, warm golden light, dust motes, detailed mechanical parts, painterly reflections, rich textures, 1990s fantasy anime aesthetic, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 34.8,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/A_kanade.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1103,
+    "prompt": "cinematic anime illustration, Kanade a quiet 20-year-old Japanese man with messy black hair, round glasses, navy duffle coat, holding a worn leather record case, standing in a vintage record shop, shelves of vinyl records, warm amber light, detailed painterly background, expressive face, rich textures, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 34.9,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/A_hands.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1104,
+    "prompt": "cinematic anime close-up, two pairs of hands carefully holding a vinyl record over a wooden counter, warm light, delicate line art, detailed shadows, painterly background, rich textures, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 34.8,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/A_listen.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1105,
+    "prompt": "cinematic anime illustration, Shiori a 19-year-old woman with short dark-brown bob, cream apron, rust-red scarf, and Kanade a 20-year-old man with messy black hair, round glasses, navy coat, listening to a record together in a vintage shop, side profile, quiet warm expressions, detailed painterly background, amber light, rich textures, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 34.8,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/A_rain.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1106,
+    "prompt": "cinematic anime background, rain streaming down a vintage record shop window at night, blurred warm neon reflections, potted plants, cozy interior, painterly raindrops, rich textures, melancholic warm mood, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 34.8,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/A_morning.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1107,
+    "prompt": "cinematic anime illustration, Shiori a 19-year-old woman with short dark-brown bob, cream apron, rust-red scarf, smiling softly while opening a vintage record shop in the morning, golden sunlight, detailed painterly background, expressive face, rich textures, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 34.9,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/C_cover.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 3100,
+    "prompt": "cute chibi anime illustration, one single scene, a tiny brave hero girl with a red cape and oversized sword standing next to a cute round blue slime, cozy cottage in a sunny forest, thick outlines, pastel colors, storybook style, soft watercolor texture, absolutely no text, no title, no letters",
+    "seconds": 47.0,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/C_hero.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 3101,
+    "prompt": "cute chibi anime illustration, tiny hero girl Lulu with short brown bob hair, big red bow, big eyes, red cape, blue tunic, brown boots, holding a wooden sword in a sunny forest, thick outlines, pastel colors, storybook style, soft watercolor texture, no text",
+    "seconds": 42.5,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/C_slime.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 3102,
+    "prompt": "cute chibi anime illustration, round blue slime with big sparkling eyes and a tiny smile, sitting on a mossy rock in a sunny forest, thick outlines, pastel colors, storybook style, soft watercolor texture, no text",
+    "seconds": 30.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/C_castle.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 3103,
+    "prompt": "cute chibi anime background, cozy little cottage with a red roof in a sunny forest, flowers, vegetable garden, thick outlines, pastel colors, storybook style, soft watercolor texture, no people, no text",
+    "seconds": 30.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/C_curry.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 3104,
+    "prompt": "cute chibi anime still life illustration, an empty cozy cottage kitchen, a steaming pot of curry on a wooden table, rice bowl, spoon, warm light, thick outlines, pastel colors, storybook style, soft watercolor texture, no people, no characters, no girl, only food and furniture, no text",
+    "seconds": 31.8,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/E_cover.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 5100,
+    "prompt": "3D rendered anime illustration, a cozy cafe inside a glass dome on the moon, Earth rising in the black starry sky, warm interior lights, clean 3D materials, cinematic composition, high detail, no text",
+    "seconds": 42.4,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/E_dome.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 5101,
+    "prompt": "3D rendered anime background, interior of a lunar cafe with a huge panoramic window, Earth rising over the gray moon surface, wooden tables, warm lamps, clean 3D materials, cinematic, no people, no text",
+    "seconds": 30.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/E_noa.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 5102,
+    "prompt": "3D rendered anime character, Noa a cheerful astronaut barista with short silver hair, white and orange spacesuit with a cafe apron, standing behind a lunar cafe counter, Earth in the window, clean 3D materials, cinematic lighting, high detail, no text",
+    "seconds": 30.5,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/E_latte.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 5103,
+    "prompt": "3D rendered anime close-up, a latte in a white cup with Earthrise latte art, on a wooden counter, lunar cafe background, warm light, clean 3D materials, cinematic, no text",
+    "seconds": 30.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/E_earth.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 5104,
+    "prompt": "3D rendered anime background, Earthrise seen through the panoramic window of a lunar cafe, gray moon surface, black starry sky, blue Earth, warm interior reflection, clean 3D materials, cinematic, no text",
+    "seconds": 30.2,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/E_toast.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 5105,
+    "prompt": "3D rendered anime close-up, two coffee cups clinking over a wooden table, Earth in the window behind, warm light, clean 3D materials, cinematic, no text",
+    "seconds": 30.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/B_cover.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_retroanime.safetensors",
+    "lora_strength": 1.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 2100,
+    "prompt": "bright cel-shaded anime illustration, a cheerful robot clerk with a round screen face, orange cap and blue apron waving in front of a neon space convenience store, Earth in the starry sky, clean bold line art, saturated colors, 90s anime aesthetic, purple retro anime style",
+    "seconds": 54.5,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/B_store.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_retroanime.safetensors",
+    "lora_strength": 1.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 2101,
+    "prompt": "bright cel-shaded anime background, interior of a space convenience store at night, colorful shelves of snacks, neon signs, big window with stars, clean bold line art, saturated colors, 90s anime aesthetic, purple retro anime style",
+    "seconds": 34.9,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/B_girl.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_retroanime.safetensors",
+    "lora_strength": 1.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 2103,
+    "prompt": "bright cel-shaded anime character, tired but kind 26-year-old office worker Mika with short black hair, beige trench coat, ID lanyard, holding a coffee can, convenience store at night, clean bold line art, saturated colors, 90s anime aesthetic, purple retro anime style",
+    "seconds": 33.6,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/B_riceball.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_retroanime.safetensors",
+    "lora_strength": 1.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 2104,
+    "prompt": "bright cel-shaded anime close-up, a glowing meteor rice ball on a convenience store counter, sparkling crumbs, steam, colorful packaging, clean bold line art, saturated colors, 90s anime aesthetic, purple retro anime style",
+    "seconds": 33.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/D_cover.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 4100,
+    "prompt": "semi-realistic seinen manga illustration, a small cozy cafe on a rainy Japanese street at dusk, warm amber window light, wet pavement reflections, detailed crosshatching, muted colors, cinematic composition, no text",
+    "seconds": 42.5,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/D_cafe.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 4101,
+    "prompt": "semi-realistic seinen manga illustration, interior of a cozy cafe on a rainy day, wooden counter, coffee cups, rain-streaked window, warm lamp light, detailed crosshatching, muted colors, cinematic composition, no text",
+    "seconds": 30.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/D_rin.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 4102,
+    "prompt": "semi-realistic seinen manga illustration, Rin a 26-year-old Japanese illustrator with shoulder-length black hair, beige cardigan, sitting by a cafe window with a sketchbook, quiet expression, detailed crosshatching, muted colors, cinematic composition, no text",
+    "seconds": 31.8,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/D_sora.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 4103,
+    "prompt": "semi-realistic seinen manga illustration, Sora a 28-year-old cafe owner with short dark hair, white shirt and brown apron, standing behind a wooden counter, gentle expression, detailed crosshatching, muted colors, cinematic composition, no text",
+    "seconds": 30.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/D_sketch.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": null,
+    "lora_strength": 0.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 4104,
+    "prompt": "semi-realistic seinen manga close-up, an open sketchbook on a cafe table with a pencil drawing of a cozy cafe exterior, coffee cup and pencil beside it, rain outside the window, detailed crosshatching, muted colors, cinematic composition, no text",
+    "seconds": 30.3,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/A_shutter.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1100,
+    "prompt": "cinematic anime illustration, Shiori a 19-year-old woman with short dark-brown bob, cream apron, rust-red scarf, opening the metal shutter of a vintage record shop at dawn, warm amber light, detailed painterly background, dynamic perspective, expressive face, rich textures, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 35.4,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/B_robot.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_retroanime.safetensors",
+    "lora_strength": 1.0,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 2102,
+    "prompt": "bright cel-shaded anime character, cheerful robot clerk with a round screen face showing blue eyes, orange cap, blue apron, holding a steaming rice ball, convenience store background, clean bold line art, saturated colors, 90s anime aesthetic, purple retro anime style",
+    "seconds": 34.8,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/art/A_cover.png",
+    "type": "text-to-image full-color manga art",
+    "model": "krea2_turbo_int8_convrot.safetensors",
+    "model_family": "Krea2 Turbo int8",
+    "lora": "krea2_anime_v4nsoul.safetensors",
+    "lora_strength": 0.7,
+    "width": 1024,
+    "height": 1536,
+    "steps": 10,
+    "cfg": 1.0,
+    "scheduler": "beta",
+    "seed": 1234,
+    "prompt": "cinematic full-color anime illustration, original character Shiori, a 19-year-old woman with short dark-brown bob, warm brown eyes, cream apron over wine-red knit sweater, long rust-red scarf, standing in a cozy vintage record shop surrounded by wooden shelves of vinyl records, amber evening light, detailed painterly background, lush gouache textures, rich jewel tones, expressive face, high detail, in the style of V4NSOUL, 2d, drawing, anime",
+    "seconds": 66.8,
+    "license": "CC0-1.0 (original synthetic output)"
+  },
+  {
+    "path": "examples/synthetic/pages/A00_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/A01_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/A02_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/A03_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/A04_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/A05_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/B00_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/B01_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/B02_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/B03_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/C00_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/C01_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/C02_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/C03_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/D00_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/D01_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/D02_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/D03_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/D04_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/E00_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/E01_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/E02_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/E03_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/E04_jp.jpg",
+    "type": "original Japanese full-color sample page",
+    "model": "PIL layout + Noto Sans JP",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/A00_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/A01_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/A02_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/A03_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/A04_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/A05_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/B00_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/B01_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/B02_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/B03_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/C00_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/C01_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/C02_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/C03_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/D00_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/D01_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/D02_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/D03_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/D04_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/E00_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/E01_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/E02_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/E03_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/translated/E04_cn.jpg",
+    "type": "Chinese localized full-color sample page",
+    "model": "PIL layout + Noto Sans SC",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/screenshots/A02_detect.jpg",
+    "type": "README feature image / pipeline GIF",
+    "model": "PIL composition",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/screenshots/books.jpg",
+    "type": "README feature image / pipeline GIF",
+    "model": "PIL composition",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/screenshots/hero.jpg",
+    "type": "README feature image / pipeline GIF",
+    "model": "PIL composition",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/screenshots/pipeline.gif",
+    "type": "README feature image / pipeline GIF",
+    "model": "PIL composition",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/screenshots/translation.jpg",
+    "type": "README feature image / pipeline GIF",
+    "model": "PIL composition",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/screenshots/typesetting.jpg",
+    "type": "README feature image / pipeline GIF",
+    "model": "PIL composition",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "examples/synthetic/pages/ and examples/synthetic/translated/",
+    "type": "original Japanese dialogue + Chinese translation",
+    "model": "DeepSeek V4.1 (writing/translation assistant)",
+    "note": "All story text and dialogue are original; no third-party manga text is included.",
+    "license": "CC0-1.0"
+  }
+]

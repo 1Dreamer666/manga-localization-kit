@@ -13,7 +13,11 @@ FORBIDDEN_SUFFIXES = {
     ".safetensors", ".ckpt", ".pt", ".pth", ".gguf", ".onnx", ".bin",
     ".mp4", ".mov", ".mkv", ".wav", ".mp3",
 }
-ALLOW_PREFIXES = ("examples/synthetic/", "docs/assets/synthetic/")
+ALLOW_PREFIXES = (
+    "examples/synthetic/",
+    "docs/assets/synthetic/",
+    "docs/assets/public-domain/",
+)
 MAX_BYTES = 5 * 1024 * 1024
 
 

@@ -33,8 +33,14 @@ output/
 *.bmp
 *.tif
 *.tiff
-!examples/synthetic/*.png
-!docs/assets/synthetic/*.png
+# Synthetic examples are original AI-generated assets and are tracked.
+!examples/synthetic/**/*.png
+!examples/synthetic/**/*.jpg
+!examples/synthetic/**/*.jpeg
+!examples/synthetic/**/*.webp
+!examples/synthetic/**/*.gif
+!docs/assets/synthetic/**
+!docs/assets/public-domain/**
 
 # Caches and logs
 .cache/

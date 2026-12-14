@@ -9,6 +9,8 @@
 
 原作版权归各自权利人所有。本仓库的 **AGPL-3.0** 仅适用于原创代码，不授予任何第三方作品的任何权利。
 
+`examples/synthetic/` 下的自制合成漫画和展示图是原创 AI 生成素材，以 **CC0-1.0** 发布；其中不含第三方角色、扫描图或公有领域扫描。详见 `examples/synthetic/LICENSE`。
+
 ## 贡献者 / Contributors
 
 贡献者不得提交上述内容。提交 Pull Request 即表示你确认：

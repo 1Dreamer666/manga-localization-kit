@@ -41,8 +41,8 @@ from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
-DEFAULT_EPUB = REPO_ROOT / "inputs" / "十三机兵防卫圈" / "十三机兵防卫圈.epub"
-DEFAULT_OUT = REPO_ROOT / "outputs" / "十三机兵防卫圈"
+DEFAULT_EPUB = Path(os.environ.get("MANGA_EPUB", REPO_ROOT / "inputs" / "book.epub"))
+DEFAULT_OUT = Path(os.environ.get("MANGA_OUT", REPO_ROOT / "outputs" / "book"))
 
 # ---------------------------------------------------------------------------
 # Fixed chapter layout (from toc.ncx).  Part numbers are the numeric suffix of
@@ -82,7 +82,7 @@ PACKS: List[Dict[str, Any]] = [
     {"id": "back", "chapter": "back", "start": 135, "end": 136, "include_cover": False},
 ]
 
-CHINESE_TITLE = "十三机兵防卫圈 官方短篇漫画集"
+CHINESE_TITLE = "漫画中文版"
 
 # Pages whose text is too stylised/dense for the detector OCR and will be
 # transcribed and laid out manually (contents, contributor comments, colophon).
@@ -1174,10 +1174,10 @@ def main() -> None:
     if args.command in ("typeset", "all"):
         run_typeset(out, force=args.force)
     if args.command in ("pack", "all"):
-        output_epub = args.output_epub or (out / "十三机兵防卫圈_中文.epub")
+        output_epub = args.output_epub or (out / "manga_zh.epub")
         pack_epub(out, output_epub.resolve())
     if args.command in ("validate", "all"):
-        output_epub = args.output_epub or (out / "十三机兵防卫圈_中文.epub")
+        output_epub = args.output_epub or (out / "manga_zh.epub")
         validate_epub(out, output_epub.resolve())
 
 

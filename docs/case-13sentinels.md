@@ -19,13 +19,14 @@ contain the original manga, translations, page images, or EPUB.
 1. EPUB unpack and spine/image manifest
 2. Speech-bubble detection + manga OCR
 3. Per-page JSON with boxes, original text, translation
-4. Inpainting text-free B&W base
-5. FLUX.2 Klein + manga colorization LoRA (0.5 MP color layer)
-6. L-channel composite at original resolution
-7. Chinese typesetting with manual overrides for titles, contents, comments,
+4. Bubble-safe text removal
+5. Chinese typesetting with manual overrides for titles, contents, comments,
    colophon, and letter pages
-8. QA contact sheets and fit report
-9. EPUB repack and validation
+6. QA contact sheets and fit report
+7. EPUB repack and validation
+
+Colorization is not part of this localization delivery; the optional
+colorization experiments are documented in `docs/benchmark.md`.
 
 ## Names
 

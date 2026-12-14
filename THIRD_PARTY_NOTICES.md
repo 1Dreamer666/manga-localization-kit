@@ -62,6 +62,15 @@ weights and copyrighted manga assets are **not** included.
 
 ## Sample assets
 
-No third-party manga pages or artwork are included. Any synthetic examples must
-be created by the contributor and must not reproduce copyrighted characters or
-scenes.
+No third-party manga pages or artwork are included. The sample books under
+`examples/synthetic/` are original AI-generated art (Krea2 Turbo int8) and are
+released under CC0-1.0; see `examples/synthetic/LICENSE`. They do not reproduce
+copyrighted characters or scenes.
+
+The sample art was generated locally with style LoRAs that are **not**
+redistributed in this repository:
+
+- `V4NSOUL` / Anime Artstyle Krea 2 Turbo (Civitai 2759847): see the model card
+- `krea2_retroanime` (Comfy-Org/Krea-2): Krea 2 Community License
+
+The style-reference images used for internal scoring are also not included.
