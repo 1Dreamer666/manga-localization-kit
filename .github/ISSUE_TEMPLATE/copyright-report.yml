@@ -1,0 +1,45 @@
+name: 版权投诉 / Copyright report
+description: 报告本仓库中涉嫌侵权的内容
+title: "[Copyright] "
+labels: ["copyright"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请只提交你确实有权主张的作品。恶意投诉会被关闭。
+        你也可以直接联系维护者：<COPYRIGHT_EMAIL>
+  - type: input
+    id: work
+    attributes:
+      label: 作品名称 / Work
+      description: 被侵权作品的名字、作者、出版社
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 侵权内容位置 / Location
+      description: 文件路径、URL 或 commit
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: 权利说明 / Rights
+      description: 你是权利人，或有权代表权利人；请简述
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 联系方式 / Contact
+      description: 邮箱或其他联系方式
+    validations:
+      required: true
+  - type: checkboxes
+    id: goodfaith
+    attributes:
+      label: 善意声明
+      options:
+        - label: 我确认以上信息真实，并愿意承担恶意投诉的责任。
+          required: true

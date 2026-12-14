@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+.env.*
+
+# Models and local inputs
+models/
+inputs/
+input/
+outputs/
+output/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+*.onnx
+*.bin
+*.epub
+*.pdf
+*.zip
+*.7z
+*.rar
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+!examples/synthetic/*.png
+!docs/assets/synthetic/*.png
+
+# Caches and logs
+.cache/
+cache/
+tmp/
+temp/
+*.log
+Thumbs.db
+.DS_Store
