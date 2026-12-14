@@ -90,4 +90,4 @@ License: **CC0-1.0** for all sample assets in this directory (see LICENSE).
 | examples/synthetic/screenshots/pipeline.gif | README feature image / pipeline GIF | PIL composition | CC0-1.0 |
 | examples/synthetic/screenshots/translation.jpg | README feature image / pipeline GIF | PIL composition | CC0-1.0 |
 | examples/synthetic/screenshots/typesetting.jpg | README feature image / pipeline GIF | PIL composition | CC0-1.0 |
-| examples/synthetic/pages/ and examples/synthetic/translated/ | original Japanese dialogue + Chinese translation | DeepSeek V4.1 (writing/translation assistant) | CC0-1.0 |
+| examples/synthetic/pages/ and examples/synthetic/translated/ | original Japanese dialogue + Chinese translation | DeepSeek V4.1 Flash 1214 (writing/translation assistant) | CC0-1.0 |

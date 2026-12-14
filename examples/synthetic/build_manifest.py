@@ -63,7 +63,7 @@ def main() -> int:
     entries.append({
         "path": "examples/synthetic/pages/ and examples/synthetic/translated/",
         "type": "original Japanese dialogue + Chinese translation",
-        "model": "DeepSeek V4.1 (writing/translation assistant)",
+        "model": "DeepSeek V4.1 Flash 1214 (writing/translation assistant)",
         "note": "All story text and dialogue are original; no third-party manga text is included.",
         "license": "CC0-1.0",
     })

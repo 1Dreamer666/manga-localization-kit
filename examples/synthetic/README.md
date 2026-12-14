@@ -31,7 +31,7 @@ pass in this sample set.
 - **Krea2 retroanime LoRA** (strength 1.0) for Book B's 90s cel-shaded look
 - Books C, D, and E use base Krea2 with style-specific prompts
 - **PIL layout/typesetting** composed panels, bubbles, captions, and SFX
-- **DeepSeek V4.1** wrote/translated the original Japanese and Chinese dialogue
+- **DeepSeek V4.1 Flash 1214** wrote/translated the original Japanese and Chinese dialogue
 
 Every generated asset is recorded in `../model_manifest.json` with its model,
 LoRA, type, output path, seed, size, and prompt. The full image list with source
