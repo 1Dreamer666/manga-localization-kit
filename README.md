@@ -80,7 +80,7 @@ you have the right to process any manga you use. Do not use this project to
 distribute copyrighted works.
 
 If you are a rights holder and believe something in this repository infringes
-your rights, contact `<COPYRIGHT_EMAIL>`; see [COPYRIGHT.md](COPYRIGHT.md).
+your rights, open a copyright report issue; see [COPYRIGHT.md](COPYRIGHT.md).
 
 ## License
 

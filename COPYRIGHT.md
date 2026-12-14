@@ -21,7 +21,7 @@
 ## 版权投诉 / Copyright reports
 
 如果你是有权权利人，认为本仓库中的内容侵犯了你的权利，请通过
-`<COPYRIGHT_EMAIL>` 联系维护者，并提供：
+[版权投诉 issue 模板](.github/ISSUE_TEMPLATE/copyright-report.yml) 提交，并提供：
 
 - 作品名称和权利人信息；
 - 侵权内容的 URL、文件名或 commit；

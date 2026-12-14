@@ -35,4 +35,4 @@
 
 ## 版权投诉
 
-请使用 `.github/ISSUE_TEMPLATE/copyright-report.yml`，或直接联系 `<COPYRIGHT_EMAIL>`。
+请使用 `.github/ISSUE_TEMPLATE/copyright-report.yml` 提交版权投诉 issue。

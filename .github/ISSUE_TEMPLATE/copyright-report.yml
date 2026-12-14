@@ -7,7 +7,6 @@ body:
     attributes:
       value: |
         请只提交你确实有权主张的作品。恶意投诉会被关闭。
-        你也可以直接联系维护者：<COPYRIGHT_EMAIL>
   - type: input
     id: work
     attributes:
